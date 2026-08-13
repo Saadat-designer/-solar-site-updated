@@ -1,0 +1,61 @@
+<svg width="180" height="260" viewBox="0 0 180 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a1830"/>
+      <stop offset="100%" stop-color="#000d23"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f6fa"/>
+      <stop offset="100%" stop-color="#d9dce4"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2733"/>
+      <stop offset="100%" stop-color="#0c1218"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7ec83e" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7ec83e" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="180" height="260" rx="14" fill="url(#bgGrad)"/>
+
+  <!-- Soft glow behind the unit -->
+  <ellipse cx="90" cy="150" rx="70" ry="90" fill="url(#glowGrad)"/>
+
+  <!-- Inverter body -->
+  <rect x="35" y="45" width="110" height="175" rx="10" fill="url(#bodyGrad)" stroke="#b9bfcc" stroke-width="1"/>
+
+  <!-- Top vent lines -->
+  <rect x="50" y="55" width="80" height="4" rx="2" fill="#b9bfcc"/>
+  <rect x="50" y="63" width="80" height="4" rx="2" fill="#c4c9d4"/>
+
+  <!-- Screen panel -->
+  <rect x="55" y="85" width="70" height="55" rx="6" fill="url(#screenGrad)"/>
+  <!-- Screen readout lines -->
+  <rect x="64" y="96" width="34" height="5" rx="2.5" fill="#7ec83e"/>
+  <rect x="64" y="107" width="50" height="4" rx="2" fill="#4a5560"/>
+  <rect x="64" y="116" width="42" height="4" rx="2" fill="#4a5560"/>
+  <!-- Status dot -->
+  <circle cx="112" cy="98" r="3" fill="#7ec83e"/>
+
+  <!-- Brand plate -->
+  <rect x="55" y="152" width="70" height="10" rx="2" fill="#c4c9d4"/>
+  <text x="90" y="160" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#5b6270" text-anchor="middle">SOLINTEG</text>
+
+  <!-- Vent grille lower -->
+  <g stroke="#c4c9d4" stroke-width="2">
+    <line x1="50" y1="180" x2="130" y2="180"/>
+    <line x1="50" y1="188" x2="130" y2="188"/>
+    <line x1="50" y1="196" x2="130" y2="196"/>
+  </g>
+
+  <!-- Bottom connectors -->
+  <rect x="60" y="205" width="14" height="10" rx="2" fill="#2b323c"/>
+  <rect x="83" y="205" width="14" height="10" rx="2" fill="#2b323c"/>
+  <rect x="106" y="205" width="14" height="10" rx="2" fill="#2b323c"/>
+
+  <!-- Base shadow -->
+  <ellipse cx="90" cy="222" rx="55" ry="6" fill="#000000" opacity="0.25"/>
+</svg>
